@@ -1,0 +1,9 @@
+train/
+valid/
+test/
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+trained_model.h5
+trained_model.keras
+__pycache__/
+*.pyc
